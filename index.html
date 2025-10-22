@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ammi’s Birthday 💚</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="intro">
+  <button id="startBtn">⋆𐙚₊˚⊹♡  𝗖𝗹𝗶𝗰𝗸 𝗠𝗲  ⋆𐙚₊˚⊹♡</button>
+
+  <script>
+    const btn = document.getElementById('startBtn');
+    btn.addEventListener('click', () => {
+      document.body.classList.add('fade-out');
+      setTimeout(() => {
+        window.location.href = 'gallery.html';
+      }, 1000); // wait 1 second for the fade-out
+    });
+  </script>
+    <canvas id="glitter"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>

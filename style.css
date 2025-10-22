@@ -1,0 +1,102 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+/* Page 1 */
+.intro {
+  background: linear-gradient(135deg, #025b37, #eaa3bd);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#startBtn {
+  position: relative;
+  z-index: 2; /* sits above the falling petals */
+  background-color: #ffffff;
+  color: #0a3d2e;
+  padding: 1rem 2rem;
+  font-size: 1.5rem;
+  border-radius: 8px;
+  font-family: 'Press Start 2P', cursive; /* pixel font vibe */
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#startBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px #062d22;
+}
+
+#startBtn:active {
+  transform: translateY(3px);
+  box-shadow: 0 3px #0a3d2e;
+}
+
+
+/* Page 2 */
+.gallery {
+  background-color: #0a3d2e;
+  color: #fff;
+  text-align: center;
+  padding-top: 50px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.polaroid-row {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.polaroid {
+  background: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  transform: rotate(-2deg);
+  width: 220px;
+}
+
+.polaroid img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* Glitter canvas */
+#glitter {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+/* fade in when the page loads */
+.fade-in {
+  animation: fadeIn 1s ease forwards;
+}
+
+/* fade out when button is clicked */
+.fade-out {
+  animation: fadeOut 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
